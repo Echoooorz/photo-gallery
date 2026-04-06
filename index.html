@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Through My Lens</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Through My Lens</h1>
+    <p>Europe &amp; Southern California</p>
+  </header>
+
+  <div class="filter-bar" id="filter-bar"></div>
+
+  <main class="photo-grid" id="photo-grid"></main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lb-close">&times;</button>
+    <button class="lightbox__arrow lb-prev" id="lb-prev">&#8249;</button>
+    <button class="lightbox__arrow lb-next" id="lb-next">&#8250;</button>
+    <div class="lightbox__content">
+      <img id="lb-img" src="" alt="" />
+      <p class="lightbox__caption" id="lb-caption"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    &copy; <span id="year"></span> Jingwen Hu. All rights reserved. Unauthorized use or reproduction of these photos is prohibited.
+  </footer>
+
+  <script src="photos.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
